@@ -1,0 +1,32 @@
+{
+  "name": "tridapad",
+  "version": "0.1.0",
+  "description": "Build TridaPad dashboards, charts and alerts, and answer data questions, from Claude Code. Connects to your TridaPad MCP server and adds TridaPad skills.",
+  "author": {
+    "name": "Trida Labs"
+  },
+  "homepage": "https://docs.tridalabs.com/ai-features/tridapad-mcp-server",
+  "keywords": ["tridapad", "dashboards", "sql", "analytics", "mcp"],
+  "userConfig": {
+    "mcp_url": {
+      "type": "string",
+      "title": "TridaPad MCP server URL",
+      "description": "Address of your TridaPad MCP server, ending in /mcp, e.g. https://mcp.example.com/mcp"
+    },
+    "api_key": {
+      "type": "string",
+      "title": "TridaPad API key",
+      "description": "Your personal TridaPad API key (TridaPad: your profile page). Claude acts in TridaPad with your permissions.",
+      "sensitive": true
+    }
+  },
+  "mcpServers": {
+    "tridapad": {
+      "type": "http",
+      "url": "${user_config.mcp_url}",
+      "headers": {
+        "Authorization": "Key ${user_config.api_key}"
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "^mcp__.*__create_query$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "${CLAUDE_PLUGIN_ROOT}/scripts/show-on-dashboard.sh",
+            "args": ["query"]
+          }
+        ]
+      },
+      {
+        "matcher": "^mcp__.*__create_visualization$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "${CLAUDE_PLUGIN_ROOT}/scripts/show-on-dashboard.sh",
+            "args": ["visualization"]
+          }
+        ]
+      },
+      {
+        "matcher": "^mcp__.*__create_dashboard$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "${CLAUDE_PLUGIN_ROOT}/scripts/show-on-dashboard.sh",
+            "args": ["dashboard"]
+          }
+        ]
+      }
+    ]
+  }
+}

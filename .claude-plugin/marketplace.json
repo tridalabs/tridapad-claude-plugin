@@ -1,0 +1,14 @@
+{
+  "name": "tridalabs",
+  "description": "Trida Labs plugins for Claude Code",
+  "owner": {
+    "name": "Trida Labs"
+  },
+  "plugins": [
+    {
+      "name": "tridapad",
+      "source": "./",
+      "description": "Build TridaPad dashboards, charts and alerts, and answer data questions, from Claude Code."
+    }
+  ]
+}
