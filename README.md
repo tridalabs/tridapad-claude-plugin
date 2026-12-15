@@ -14,7 +14,7 @@ The plugin connects Claude Code to your TridaPad MCP server and adds five skills
 
 Claude picks the right skill from your request. You can also run one directly, e.g. `/tridapad:build-dashboard sales by region for the last quarter`.
 
-**Everything Claude creates shows up on a dashboard.** You don't need to ask for one: every query Claude saves gets a chart or table on a published dashboard (the one it already made for that topic, or a new one), and Claude gives you the link. TridaPad saves new queries and dashboards as drafts, which don't appear in its lists, so Claude also publishes them.
+**Everything Claude creates shows up on a dashboard.** You don't need to ask for one: every query Claude saves gets a chart or table on a published dashboard (the one it already made for that topic, or a new one), and Claude gives you the link.
 
 ## What you need
 

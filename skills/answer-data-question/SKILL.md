@@ -22,9 +22,9 @@ Goal: one correct, tested query and a short plain-language answer. Create nothin
 
 ## Saving a query
 
-Only when the user asks: `create_query(data_source_id, name, query)` with the exact SQL you tested, then `update_query(query_id, is_draft="false")` to publish it (new queries start as drafts).
+Only when the user asks: `create_query(data_source_id, name, query)` with the exact SQL you tested.
 
-Every saved query must also show on a published dashboard, without the user having to ask: give it a visualization (a chart that fits the result, or a TABLE) and put it on a dashboard, as in the `build-dashboard` skill. Reuse the dashboard from this conversation if there is one; otherwise create one named after the topic and publish it with `update_dashboard(dashboard_id, is_draft=false)`. Give the user the dashboard link.
+Every saved query must also show on a published dashboard, without the user having to ask: give it a visualization (a chart that fits the result, or a TABLE) and put it on a dashboard, as in the `build-dashboard` skill. Reuse the dashboard from this conversation if there is one; otherwise create one named after the topic. Give the user the dashboard link.
 
 ## Dates
 

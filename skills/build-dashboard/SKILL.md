@@ -51,7 +51,7 @@ Goal: tested queries, the right visualization for each, one finished dashboard. 
 
    Layout: the grid is 12 columns wide. Counters along the top (`size_x` 3, `size_y` 4), charts half width (`size_x` 6, `size_y` 8) or full width (12), tables full width. Widgets without positions stack full width in list order.
 
-   If `create_dashboard_with_widgets` is not available, build step by step: `create_query`, then `update_query(query_id, is_draft="false")` to publish it, `create_visualization`, `create_dashboard`, `add_widget` for each visualization, and finally `update_dashboard(dashboard_id, is_draft=false)`. TridaPad creates every query and dashboard as a draft, and drafts don't show in the dashboard list, so skipping either publish step leaves the user with nothing to see.
+   If `create_dashboard_with_widgets` is not available, build step by step: `create_query`, `create_visualization`, `create_dashboard`, then `add_widget` for each visualization. A visualization that isn't on a dashboard is something the user never sees.
 7. **Share only when asked.** If the user wants a public or shareable link, call `share_dashboard(dashboard_id)` and give them the `public_url`.
 8. **Reply.** Give the dashboard name and link, and one line per visualization saying what it shows. The build returns a path like `/dashboard/sales-overview`; put the user's TridaPad address in front of it when you know it.
 

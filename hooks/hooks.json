@@ -7,7 +7,9 @@
           {
             "type": "command",
             "command": "${CLAUDE_PLUGIN_ROOT}/scripts/show-on-dashboard.sh",
-            "args": ["query"]
+            "args": [
+              "query"
+            ]
           }
         ]
       },
@@ -17,17 +19,9 @@
           {
             "type": "command",
             "command": "${CLAUDE_PLUGIN_ROOT}/scripts/show-on-dashboard.sh",
-            "args": ["visualization"]
-          }
-        ]
-      },
-      {
-        "matcher": "^mcp__.*__create_dashboard$",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "${CLAUDE_PLUGIN_ROOT}/scripts/show-on-dashboard.sh",
-            "args": ["dashboard"]
+            "args": [
+              "visualization"
+            ]
           }
         ]
       }

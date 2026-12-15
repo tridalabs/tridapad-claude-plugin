@@ -20,7 +20,7 @@ Always look before changing anything, and change the existing items rather than 
 
 **Change a query's SQL**: test the new SQL with `execute_adhoc_query` first (it must return rows), then `update_query(query_id, query=new_sql)`. If the columns changed, update the visualization's column mapping too.
 
-**Add a visualization**: test its query, then `create_query`, `update_query(query_id, is_draft="false")`, `create_visualization`, and `add_widget(dashboard_id, visualization_id, col, row, size_x, size_y)` in a free row from `get_dashboard_layout`. A visualization must never be left off a dashboard.
+**Add a visualization**: test its query, then `create_query`, `create_visualization`, and `add_widget(dashboard_id, visualization_id, col, row, size_x, size_y)` in a free row from `get_dashboard_layout`. A visualization must never be left off a dashboard.
 
 **Dashboard not showing in the list**: it is probably still a draft. Publish it with `update_dashboard(dashboard_id, is_draft=false)`, and publish its queries with `update_query(query_id, is_draft="false")`.
 
