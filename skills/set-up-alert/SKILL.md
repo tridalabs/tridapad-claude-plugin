@@ -11,7 +11,7 @@ An alert needs three things: a saved query that returns the value to watch, a co
 
 1. **The query.**
    - Existing: find it with `list_queries(search="name")` and check its columns with `get_query`.
-   - New: write SQL that returns the value to watch in one row (e.g. `SELECT AVG(price) AS avg_price FROM ...`), test it with `execute_adhoc_query`, then `create_query` and `update_query(query_id, is_draft="false")`. Like every saved query, show it on a published dashboard: a COUNTER of the watched value is usually right (see the `build-dashboard` skill).
+   - New: write SQL that returns the value to watch in one row (e.g. `SELECT AVG(price) AS avg_price FROM ...`), test it with `execute_adhoc_query`, then `create_query`. Like every saved query, show it on a published dashboard: a COUNTER of the watched value is usually right (see the `build-dashboard` skill).
 2. **The condition.** Agree on the column, operator and threshold, e.g. "when `avg_price` < 1500". Operators: `>`, `<`, `>=`, `<=`, `==`, `!=`.
 3. **Create the alert**: `create_alert(name, query_id, column, operator, threshold)`. `rearm_seconds` (default 3600) is the minimum time between two notifications.
 4. **The destination.**
