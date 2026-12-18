@@ -13,6 +13,11 @@
       "title": "TridaPad MCP server URL",
       "description": "Address of your TridaPad MCP server, ending in /mcp, e.g. https://mcp.example.com/mcp"
     },
+    "tridapad_url": {
+      "type": "string",
+      "title": "TridaPad address",
+      "description": "The address you open TridaPad at, e.g. https://tridapad.example.com. Requests you send from TridaPad's Claude panel with Terminal then run in your open Claude Code session."
+    },
     "api_key": {
       "type": "string",
       "title": "TridaPad API key",
